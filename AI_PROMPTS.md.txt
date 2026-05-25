@@ -1,0 +1,87 @@
+# AI Prompt Log
+
+## Prompt 1
+Create a responsive home page for a Cafe Management System using HTML, CSS, and JavaScript with two buttons: Explore Menu and AI Recipe Generator.
+
+### AI Output
+Generated a responsive landing page design with navigation and buttons.
+
+### Refinement
+Adjusted button alignment and improved mobile responsiveness manually.
+
+---
+
+## Prompt 2
+Create a login page for cafe users and admin using HTML and CSS.
+
+### AI Output
+Generated a login form with email and password fields.
+
+### Refinement
+Modified form styling and added custom validation in JavaScript.
+
+---
+
+## Prompt 3
+Generate an Add to Cart functionality using JavaScript for cafe menu items.
+
+### AI Output
+Created JavaScript functions for adding products to cart.
+
+### Refinement
+Fixed cart quantity update issue and improved total price calculation.
+
+---
+
+## Prompt 4
+Create a Place Order and Payment Selection feature using JavaScript.
+
+### AI Output
+Generated order confirmation and payment option logic.
+
+### Refinement
+Improved order validation and fixed payment button errors.
+
+---
+
+## Prompt 5
+Create an Admin Dashboard to add and delete menu items dynamically.
+
+### AI Output
+Generated admin panel interface and menu management functionality.
+
+### Refinement
+Modified dashboard layout and fixed delete menu bug.
+
+---
+
+## Prompt 6
+Generate a menu rating system using JavaScript.
+
+### AI Output
+Created star rating functionality for menu items.
+
+### Refinement
+Improved rating display and prevented duplicate ratings.
+
+---
+
+## Prompt 7
+Create an AI Recipe Generator where users enter ingredients and receive recipe suggestions.
+
+### AI Output
+Generated ingredient input and recipe suggestion functionality.
+
+### Refinement
+Enhanced recipe display styling and improved ingredient matching logic.
+
+---
+
+## Prompt 8
+Fix JavaScript errors and improve overall responsiveness of the Cafe Management System project.
+
+### AI Output
+Suggested code corrections and responsive CSS improvements.
+
+### Refinement
+Manually optimized layout spacing and fixed navigation responsiveness.

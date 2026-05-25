@@ -1,0 +1,413 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header / Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px; /* top-bottom 10px, left-right 30px */
+    background: transparent;
+    color: #fff;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.admin-btn {
+    background-color: #ff7600;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.admin-btn:hover {
+    background-color: #e06900;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: url('uscafe.jpeg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+        width: 100%;
+
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.hero-text .btn {
+    padding: 12px 30px;
+    background-color: #f0a500;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.hero-text .btn:hover {
+    background-color: #d18e00;
+}
+
+
+.ai-btn {
+    padding: 12px 30px;
+    background-color: #1fce53;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ai-btn:hover {
+    background-color: #16a043;
+    transform: scale(1.05);
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 30px 50px;
+    font-size: 16px;
+    position: relative;
+}
+
+footer a {
+    color: #f0a500;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+footer .social {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer .social a {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #444;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+footer .social a:hover {
+    background-color: #f0a500;
+    color: #222;
+    transform: scale(1.1);
+}
+/* menu page  */
+.menu-section {
+    padding: 100px 50px;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.menu-section h1 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #333;
+}
+
+/* Cafe Box Style */
+.cafe-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-color: #fff;
+    padding: 40px;
+    margin-bottom: 50px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cafe-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.cafe-img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cafe-content {
+    max-width: 500px;
+    text-align: left;
+}
+
+.cafe-content h2 {
+    font-size: 28px;
+    color: #f0a500;
+    margin-bottom: 15px;
+}
+
+.cafe-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.cafe-content .btn {
+    padding: 10px 25px;
+    background-color: #f0a500;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.cafe-content .btn:hover {
+    background-color: #d18e00;
+}
+/* cafe one menu */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    margin: top 30px;
+}
+
+/* Add margin-top to food-section h2 */
+.food-section h2 {
+    font-size: 38px;             /* thoda aur bada */
+    color: #1fce53;              /* bright green */
+    margin-bottom: 25px;
+    margin-top: 70px;
+    text-align: center;          /* center align heading */
+    letter-spacing: 2px;         /* thoda spacing letters ke beech */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3); /* subtle shadow for depth */
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Underline effect with gradient */
+.food-section h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #f0a500, #1fce53);
+    display: block;
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+
+
+.food-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 220px;
+    text-align: center;
+}
+
+.food-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.food-item img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.food-item h3 {
+    font-size: 20px;
+    margin: 10px 0 5px;
+    color: #f0a500;
+}
+
+.food-item p {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #333;
+}
+
+.food-item input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.food-item .btn {
+    padding: 8px 15px;
+    background-color: #f0a500;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.food-item .btn:hover {
+    background-color: #d18e00;
+}
+
+/* ORDER  Form */
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 10px;
+    background: #f7f7f7;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.order-form input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.order-form .btn {
+    padding: 8px 12px;
+    border: none;
+    background: #ff7b00;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.order-form .btn:hover {
+    background: #e56c00;
+}
+/* confirm oder css */
+/* Confirm box container */
+.confirm-box {
+    background: #ffffff;
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.confirm-box:hover {
+    transform: translateY(-5px);
+}
+
+/* Heading */
+.confirm-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Order details */
+.detail {
+    font-size: 18px;
+    margin: 12px 0;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Buttons container */
+.btn-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Buttons styling */
+.btn {
+    background: #ff7600;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 17px;
+    margin: 10px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background: #e06900;
+    transform: scale(1.05);
+}
+
+/* Cancel button inside link */
+.btn-container a {
+    text-decoration: none;
+}
+
